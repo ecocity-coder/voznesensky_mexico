@@ -5,7 +5,7 @@
 Материал: «Мехико-Сити» А. А. Вознесенского (1981), 23 строки
 Инструменты: Python, pymorphy3, stanza, SequenceMatcher, matplotlib
 
-![Оценки рифм по строкам](figures/rhyme.png)
+![Оценки рифм по строкам](mexico.png)
 
 ---
 
